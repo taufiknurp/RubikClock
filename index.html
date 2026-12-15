@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rubik Clock</title>
+
+    <!-- Google Model Viewer -->
+    <script type="module"
+        src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js">
+    </script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ==================================================
+         NAVBAR
+    =================================================== -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            RUBIK CLOCK
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="#tentang">Tentang</a>
+            </li>
+
+            <li>
+                <a href="#model">3D Model</a>
+            </li>
+
+            <li>
+                <a href="#eksplorasi">Eksplorasi</a>
+            </li>
+
+            <li>
+                <a href="#ar">AR</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+
+    <!-- ==================================================
+         HERO
+    =================================================== -->
+
+    <section class="hero">
+
+        <!-- BAGIAN KIRI -->
+
+        <div class="hero-content">
+
+            <p class="section-label">
+                MECHANICAL PUZZLE
+            </p>
+
+            <h1>
+                Rubik Clock
+            </h1>
+
+            <p class="hero-description">
+                Rubik mekanik dua sisi berbentuk lingkaran
+                dengan susunan jam yang dapat diputar melalui
+                kombinasi tombol dan roda pengatur.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#model" class="btn">
+                    Lihat Model 3D
+                </a>
+
+                <a href="#tentang" class="btn">
+                    Selengkapnya
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- BAGIAN KANAN -->
+
+        <div class="hero-visual">
+
+            <div class="hero-circle">
+
+                <img
+                    src="images/rubik-clock-front.png"
+                    alt="Rubik Clock"
+                >
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==================================================
+         TENTANG RUBIK CLOCK
+    =================================================== -->
+
+    <section class="about" id="tentang">
+
+        <div class="about-content">
+
+            <p class="section-label">
+                TENTANG
+            </p>
+
+            <h2 class="section-title">
+                Sebuah Permainan Puzzle<br>
+                Menguji Logika.
+            </h2>
+
+
+            <p class="about-text">
+                Rubik Clock adalah teka-teki mekanik dua sisi
+                berbentuk cakram yang memiliki 18 jam mini,
+                yaitu 9 jam yang tersusun dalam grid 3×3 pada
+                sisi depan dan 9 jam pada sisi belakang.
+                Setiap jam memiliki jarum yang dapat diubah
+                posisinya menggunakan tombol dan roda pengatur
+                yang terdapat pada objek.
+            </p>
+
+
+            <p class="about-text">
+                Cara memainkannya adalah dengan mengatur semua
+                jarum hingga menunjukkan posisi yang sama,
+                yaitu pukul 12.00. Karena beberapa jarum dapat
+                bergerak secara bersamaan, pemain perlu mengatur
+                kombinasi gerakan dengan tepat untuk menyelesaikan
+                puzzle ini.
+            </p>
+
+
+            <!-- FOTO -->
+
+            <div class="about-image">
+
+                <img
+                    src="images/rubik-clock-front.png"
+                    alt="Rubik Clock tampak depan"
+                >
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==================================================
+         3D MODEL
+    =================================================== -->
+
+    <section class="model-section" id="model">
+
+        <p class="section-label">
+            3D MODEL
+        </p>
+
+        <h2 class="section-title">
+            Lihat dari<br>
+            berbagai sudut.
+        </h2>
+
+        <p class="section-text">
+            Putar dan perbesar model untuk melihat bentuk
+            Rubik Clock secara lebih dekat.
+        </p>
+
+
+        <div class="model-container">
+
+            <model-viewer
+                src="models/RubikClock.glb"
+                alt="Model 3D Rubik Clock"
+                camera-controls
+                auto-rotate
+                shadow-intensity="1"
+                exposure="2"
+                environment-image="neutral"
+                interaction-prompt="auto">
+
+            </model-viewer>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==================================================
+         EKSPLORASI
+    =================================================== -->
+
+    <section class="explore" id="eksplorasi">
+
+        <div class="explore-intro">
+
+            <p class="section-label">
+                EKSPLORASI
+            </p>
+
+            <h2 class="section-title">
+                Kenali setiap<br>
+                bagiannya.
+            </h2>
+
+            <p class="section-text">
+                Rubik Clock memiliki bentuk dua sisi dengan
+                mekanisme yang saling terhubung. Lihat bagian
+                depan dan belakang untuk memahami bentuk serta
+                susunan Rubik Clock.
+            </p>
+
+        </div>
+
+
+        <!-- FOTO DEPAN & BELAKANG -->
+
+        <div class="explore-images">
+
+
+            <!-- DEPAN -->
+
+            <div class="image-card">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="images/rubik-clock-front.png"
+                        alt="Rubik Clock tampak depan"
+                    >
+
+                </div>
+
+                <h3>
+                    Tampak Depan
+                </h3>
+
+                <p>
+                    Sisi depan menampilkan sembilan jam
+                    yang tersusun dalam pola 3×3.
+                </p>
+
+            </div>
+
+
+            <!-- BELAKANG -->
+
+            <div class="image-card">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="images/rubik-clock-back.png"
+                        alt="Rubik Clock tampak belakang"
+                    >
+
+                </div>
+
+                <h3>
+                    Tampak Belakang
+                </h3>
+
+                <p>
+                    Sisi belakang memiliki susunan jam
+                    yang sama dengan bagian depan 
+                    yang menjadi bagian dari mekanisme Rubik Clock.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- FITUR -->
+
+        <div class="feature-grid">
+
+
+            <div class="feature-card">
+
+                <h3>
+                    Clock Hands
+                </h3>
+
+                <p>
+                    Setiap jam memiliki jarum yang dapat
+                    diposisikan untuk mencapai konfigurasi
+                    penyelesaian puzzle.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <h3>
+                    Control Mechanism
+                </h3>
+
+                <p>
+                    Tombol dan roda pengatur digunakan
+                    untuk menggerakkan jarum secara
+                    bersamaan melalui kombinasi tertentu.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <h3>
+                    Two-Sided Design
+                </h3>
+
+                <p>
+                    Rubik Clock memiliki dua sisi yang
+                    saling terhubung dalam satu mekanisme
+                    puzzle.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <h3>
+                    18 Clocks
+                </h3>
+
+                <p>
+                    Terdapat 18 jam mini, dengan sembilan
+                    jam pada masing-masing sisi.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==================================================
+         CARA BERMAIN
+    =================================================== -->
+
+    <section class="how">
+
+        <p class="section-label">
+            CARA BERMAIN
+        </p>
+
+        <h2 class="section-title">
+            Putar<br>
+            dan<br>
+            Selesaikan
+        </h2>
+
+
+        <div class="steps">
+
+
+            <div class="step">
+
+                <div class="step-number">
+                    01
+                </div>
+
+                <h3>
+                    Putar
+                </h3>
+
+                <p>
+                    Gunakan tombol dan roda pengatur
+                    untuk mengubah posisi jarum jam.
+                </p>
+
+            </div>
+
+
+            <div class="step">
+
+                <div class="step-number">
+                    02
+                </div>
+
+                <h3>
+                    Amati
+                </h3>
+
+                <p>
+                    Perhatikan perubahan posisi jarum
+                    pada kedua sisi Rubik Clock.
+                </p>
+
+            </div>
+
+
+            <div class="step">
+
+                <div class="step-number">
+                    03
+                </div>
+
+                <h3>
+                    Selesaikan
+                </h3>
+
+                <p>
+                    Atur seluruh jarum hingga berada
+                    pada posisi pukul 12.00.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==================================================
+         AUGMENTED REALITY
+    =================================================== -->
+
+    <section class="ar" id="ar">
+
+        <div class="ar-content">
+
+            <p class="section-label">
+                AUGMENTED REALITY
+            </p>
+
+            <h2 class="section-title">
+                Bawa Rubik Clock<br>
+                ke dunia nyata.
+            </h2>
+
+            <p class="ar-description">
+                Gunakan kamera smartphone untuk melihat
+                model Rubik Clock dalam Augmented Reality.
+                Pindai QR Code di bawah untuk membuka
+                pengalaman AR.
+            </p>
+
+
+            <!-- QR CODE -->
+
+            <div class="qr-container">
+
+                <img
+                    src="images/assemblr-qr.png"
+                    alt="QR Code Augmented Reality Rubik Clock"
+                >
+
+                <p>
+                    Pindai QR Code menggunakan smartphone
+                </p>
+
+            </div>
+
+
+            <!-- BUTTON -->
+
+            <div class="ar-buttons">
+
+                <a
+                    href="https://asblr.com/v3sqFyv"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-light"
+                >
+                    Buka Pengalaman AR
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==================================================
+         FOOTER
+    =================================================== -->
+
+    <footer>
+
+        <div class="footer-logo">
+            RUBIK CLOCK
+        </div>
+
+        <div class="footer-text">
+            Taufik Nur Primundianto
+        </div>
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
